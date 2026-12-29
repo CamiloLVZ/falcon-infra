@@ -26,7 +26,6 @@ resource "aws_security_group" "falcon_rds_sg" {
   name                   = "falcon-rds-sg"
   revoke_rules_on_delete = null
   tags                   = {}
-  tags_all               = {}
   vpc_id                 = "vpc-0524f3c2d7145d633"
 }
 
@@ -78,6 +77,5 @@ resource "aws_security_group" "falcon_ec2_sg" {
   name                   = "falcon-ec2-sg"
   revoke_rules_on_delete = null
   tags                   = {}
-  tags_all               = {}
   vpc_id                 = "vpc-0524f3c2d7145d633"
 }

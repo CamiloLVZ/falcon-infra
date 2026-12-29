@@ -5,7 +5,6 @@ resource "aws_route53_zone" "api" {
   force_destroy     = false
   name              = var.api_domain
   tags              = {}
-  tags_all          = {}
 }
 
 # __generated__ by Terraform
